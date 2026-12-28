@@ -1,8 +1,8 @@
 {
- "ts": "2026-12-28 07:55:18",
- "head": "437acce225e7c4cec34dd4b732de947c1d933e17",
+ "ts": "2026-12-28 18:03:23",
+ "head": "5dc21968a387d9b459f7bbcf2cc7e13c9333ca3a",
  "deploy_ready": true,
  "origen": "github-actions",
  "modo": "donrosendo",
- "resultado": "sin-cambios"
+ "resultado": "deploy-ok"
 }
